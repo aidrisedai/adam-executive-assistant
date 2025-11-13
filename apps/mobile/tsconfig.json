@@ -1,0 +1,15 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react-native",
+    "strict": true,
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["src", "app", "*.ts", "*.tsx"],
+  "references": [
+    { "path": "../../packages/shared" },
+    { "path": "../../packages/core" }
+  ]
+}
